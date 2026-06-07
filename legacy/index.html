@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharif Md. Arefin — CS Undergrad, University of Dhaka</title>
+  <meta name="description" content="Portfolio of Sharif Md. Arefin — 1st-year Computer Science student at the University of Dhaka, competitive programmer, and eFootball enthusiast." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Theme script loaded early to prevent flash -->
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- ====== Sky Layer: Sun + Clouds (Light mode) ====== -->
+  <div class="sky-layer" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <!-- ====== Stars Layer + Moon (Dark mode) ====== -->
+  <div class="stars-layer" aria-hidden="true">
+    <div class="stars-sm"></div>
+    <div class="stars-md"></div>
+    <div class="stars-lg"></div>
+    <div class="moon"></div>
+  </div>
+
+  <div class="container" id="scroll-container">
+
+    <!-- ====== Header ====== -->
+    <header class="header" id="header">
+      <h1 class="header__name" id="name-btn" role="button" tabindex="0" title="Click to see my photo">Sharif Md. Arefin</h1>
+
+      <!-- Theme toggle with Eid crescent moon icon -->
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        title="Toggle theme"
+      >
+        <div class="theme-toggle__track">
+          <div class="theme-toggle__knob">
+            <svg
+              class="theme-toggle__icon theme-toggle__icon--moon"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path d="M21.752 15.002A9.718 9.718 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+            </svg>
+          </div>
+        </div>
+        <span class="theme-toggle__label">Dark mode</span>
+      </button>
+    </header>
+
+    <!-- ====== Photo Modal ====== -->
+    <div class="photo-modal" id="photo-modal" aria-hidden="true">
+      <div class="photo-modal__backdrop" id="photo-modal-backdrop"></div>
+      <div class="photo-modal__content">
+        <img
+          class="photo-modal__img"
+          src="sharif.jpg"
+          alt="Sharif Md. Arefin"
+        />
+        <button class="photo-modal__close" id="photo-modal-close" aria-label="Close photo">&times;</button>
+      </div>
+    </div>
+
+    <!-- ====== Divider ====== -->
+    <hr class="divider" />
+
+    <!-- ====== Scroll Sections ====== -->
+    <main class="scroll-sections">
+
+    <!-- ====== Section: Intro ====== -->
+    <section class="section" id="section-intro">
+      <div class="panel-card panel-card--du reveal">
+        <div class="intro__body">
+          <span class="section-label">About Me</span>
+          <p class="intro__text">
+            Hello there, <strong>Assalamu alaikum</strong>. This is
+            <span class="highlight">Sharif</span>, I am currently pursuing
+            bachelor's in computer science at the
+            <span class="highlight">University of Dhaka</span>
+            (<strong>CSEDU</strong>). I'm a running first year undergrad of
+            <strong>CSEDU 31st batch</strong>.
+          </p>
+        </div>
+        <a class="du-logo-link" href="https://eco.du.ac.bd/" target="_blank" rel="noopener noreferrer" title="University of Dhaka">
+          <img src="logo-du.png" alt="University of Dhaka" class="du-logo-link__img" />
+        </a>
+      </div>
+    </section>
+
+    <!-- ====== Section: Education ====== -->
+    <section class="section" id="section-education">
+      <div class="panel-card reveal">
+        <span class="section-label">Education</span>
+        <div class="edu-cards">
+
+          <!-- HSC -->
+          <a class="edu-card edu-card--link" href="https://sjs.edu.bd/new/index.php" target="_blank" rel="noopener noreferrer">
+            <div class="edu-card__icon"><img src="logo-sjhss.png" alt="SJHSS Logo" class="edu-card__logo" /></div>
+            <div class="edu-card__body">
+              <h3 class="edu-card__title">St. Joseph Higher Secondary School <span class="edu-card__arrow">↗</span></h3>
+              <p class="edu-card__subtitle">
+                Ex Josephite &mdash; HSC 2024
+              </p>
+              <span class="edu-card__badge">GPA 5.00</span>
+            </div>
+          </a>
+
+          <!-- SSC -->
+          <a class="edu-card edu-card--link" href="http://www.annadaghs.edu.bd/" target="_blank" rel="noopener noreferrer">
+            <div class="edu-card__icon"><img src="logo-annada.png" alt="Annada Logo" class="edu-card__logo" /></div>
+            <div class="edu-card__body">
+              <h3 class="edu-card__title">Annada Govt. High School <span class="edu-card__arrow">↗</span></h3>
+              <p class="edu-card__subtitle">
+                Ex Annadian &mdash; SSC 2022
+              </p>
+              <span class="edu-card__badge">GPA 5.00</span>
+              <span class="edu-card__badge edu-card__badge--alt">Scholarship</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Section: Hobbies ====== -->
+    <section class="section" id="section-hobbies">
+      <div class="panel-card reveal">
+        <span class="section-label">Hobbies &amp; Interests</span>
+        <p class="hobbies__text">
+          I do casual <strong>competitive programming</strong>, <strong>CTF</strong>, randomly do
+          problem solving on <span class="highlight">Leetcode</span>,
+          <span class="highlight">CF</span>,
+          <span class="highlight">CSES</span>,
+          <span class="highlight">Hackerrank</span>. I am a passionate
+          <strong>eFootball</strong> lover and love to push through the ranks on
+          division or ranked matches.
+        </p>
+        <div class="hobby-tags">
+          <a class="hobby-tag hobby-tag--link" href="https://learn.cylabacademy.org/profile" target="_blank" rel="noopener noreferrer">
+            <span class="hobby-tag__icon">🏴‍☠️</span> picoCTF
+            <span class="hobby-tag__arrow">↗</span>
+          </a>
+          <a class="hobby-tag hobby-tag--link" href="https://leetcode.com/u/lowkey_xoder/" target="_blank" rel="noopener noreferrer">
+            <span class="hobby-tag__icon">💡</span> Leetcode
+            <span class="hobby-tag__arrow">↗</span>
+          </a>
+          <a class="hobby-tag hobby-tag--link" href="https://codeforces.com/profile/SMA_SHanto" target="_blank" rel="noopener noreferrer">
+            <span class="hobby-tag__icon">🔥</span> Codeforces
+            <span class="hobby-tag__arrow">↗</span>
+          </a>
+          <a class="hobby-tag hobby-tag--link" href="https://cses.fi/user/403100" target="_blank" rel="noopener noreferrer">
+            <span class="hobby-tag__icon">📘</span> CSES
+            <span class="hobby-tag__arrow">↗</span>
+          </a>
+          <a class="hobby-tag hobby-tag--link" href="https://www.hackerrank.com/profile/iconiclm30" target="_blank" rel="noopener noreferrer">
+            <span class="hobby-tag__icon">💻</span> HackerRank
+            <span class="hobby-tag__arrow">↗</span>
+          </a>
+          <span class="hobby-tag hobby-tag--handle" data-handle="the_SMASHboy" tabindex="0">
+            <span class="hobby-tag__icon">⚽</span> eFootball
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Footer (inside scroll container) ====== -->
+    <footer class="footer" id="footer">
+      <p class="footer__text">
+        &copy; 2026 <span class="footer__name">Sharif Md. Arefin</span> &middot; University of Dhaka
+      </p>
+    </footer>
+
+    </main><!-- /.scroll-sections -->
+
+  </div>
+
+</body>
+</html>
